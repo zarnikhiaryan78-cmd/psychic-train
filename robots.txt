@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zarnikhiaryan78-cmd.github.io/psychic-train/sitemap.xml

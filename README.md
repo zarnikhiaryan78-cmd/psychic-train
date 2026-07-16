@@ -9,11 +9,20 @@ and converted into a plain, framework-free static site.
 ## Structure
 
 ```
-index.html         Resume page (semantic HTML, h1→h2→h3 hierarchy)
+index.html         Resume page, English (semantic HTML, h1→h2→h3 hierarchy)
+de/index.html      German version (Lebenslauf)
+fa/index.html      Farsi version (RTL, Vazirmatn)
 css/styles.css     Design-system tokens & base styles ("Modernist")
 css/resume.css     Page layout, responsive, and print rules
+css/rtl.css        RTL overrides for the Farsi page
 js/main.js         Print / Save PDF button
-assets/            favicon.svg, og-image.png
+resume.json        Machine-readable resume (JSON Resume standard)
+llms.txt           AI-assistant-facing summary of verified facts
+sitemap.xml        Sitemap with hreflang alternates
+robots.txt         Crawl policy + sitemap pointer
+assets/            favicon, og-image, QR code, vCard, EN/DE/FA PDFs
+docs/              60-second video intro script
+.github/           Workflow that regenerates the PDFs on every push
 ```
 
 ## Local preview
@@ -40,3 +49,8 @@ merge/push the changed files to `gh-pages`.
   edit `--color-accent` at the top of `css/resume.css`.
 - Print stylesheet keeps the two-column layout and compact spacing so the
   page prints as a clean 2-page PDF (use the "Print / Save PDF" button).
+- Structured data: schema.org Person/Book JSON-LD on every page, plus
+  `resume.json` and `llms.txt` so AI screeners and assistants read the
+  owner-verified facts instead of guessing.
+- The downloadable PDFs are regenerated automatically by the
+  `refresh-pdfs.yml` workflow whenever `gh-pages` changes.

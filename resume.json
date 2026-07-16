@@ -1,0 +1,93 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Aryan Zarnikhi",
+    "label": "Marketing & Business-Operations Specialist | MBA Candidate (Marketing, Expected 2026)",
+    "email": "arianzz122581@gmail.com",
+    "phone": "+1 818-302-7614",
+    "url": "https://zarnikhiaryan78-cmd.github.io/psychic-train/",
+    "summary": "Marketing and business-operations professional pursuing an MBA in Marketing at Iran University of Science and Technology (expected 2026). Hands-on experience across marketing, product coordination, market research, and process improvement, gained in a small, fast-moving team where responsibilities spanned multiple functions at once. Published author on AI in marketing and a practical user of AI tools (Claude, ChatGPT) to accelerate research, writing, and analysis. Trilingual — Farsi (native), English (C2), German (C1). Based in Luxembourg (CET), with 4+ hours of daily overlap with US Eastern and full overlap with EU, UK, and MENA time zones.",
+    "location": {
+      "city": "Luxembourg",
+      "countryCode": "LU"
+    },
+    "profiles": []
+  },
+  "work": [
+    {
+      "name": "Amadeh Laziz",
+      "position": "Marketing & Business Operations Coordinator",
+      "startDate": "2022-07",
+      "endDate": "2023-06",
+      "highlights": [
+        "Took on a blended marketing, product, and operations role on a small, fast-moving team, contributing across multiple functions as needed rather than one fixed track.",
+        "Supported market and competitor research, including customer surveys and competitive analysis, to inform product and marketing decisions.",
+        "Contributed to product lifecycle activities from planning through launch, working with design and technical colleagues to define requirements.",
+        "Helped streamline internal workflows and document standard operating procedures to reduce process bottlenecks.",
+        "Executed digital marketing campaigns across social and paid channels and coordinated with external partners on promotional content.",
+        "Coordinated cross-functional project work — stakeholder communication, milestone tracking, and vendor coordination — introducing lightweight Agile/Jira practices where useful."
+      ]
+    },
+    {
+      "name": "Independent / Self-Directed",
+      "position": "Cryptocurrency Investor",
+      "startDate": "2022-01",
+      "summary": "Manage a personal portfolio using a research-driven, long-term approach, following market trends and technical/fundamental analysis."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Iran University of Science and Technology",
+      "studyType": "Master of Business Administration (MBA)",
+      "area": "Marketing",
+      "startDate": "2023",
+      "summary": "In progress — expected 2026"
+    },
+    {
+      "institution": "Garmsar University",
+      "studyType": "Bachelor of Science",
+      "area": "Industrial Engineering",
+      "startDate": "2017",
+      "endDate": "2022"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Marketing Research",
+      "issuer": "Vije School of Visual Communications (VSVC), Tehran",
+      "date": "2023"
+    }
+  ],
+  "publications": [
+    {
+      "name": "The Rise of AI in Marketing: Unleashing the Power of Data and Automation",
+      "publisher": "Self-published",
+      "releaseDate": "2023",
+      "summary": "Available on Amazon and Apple Books."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Marketing & Product",
+      "keywords": ["Market Research", "Product Coordination", "Go-to-Market Support", "Digital Marketing", "Business Process Improvement"]
+    },
+    {
+      "name": "Project & People Management",
+      "keywords": ["Agile/Scrum Basics", "Cross-Functional Coordination", "Stakeholder Communication"]
+    },
+    {
+      "name": "AI & Productivity Tools",
+      "keywords": ["Claude", "ChatGPT", "Prompt Engineering", "Microsoft Excel (Advanced)", "Power BI"]
+    }
+  ],
+  "languages": [
+    { "language": "Farsi", "fluency": "Native speaker" },
+    { "language": "English", "fluency": "Fluent (C2)" },
+    { "language": "German", "fluency": "Fluent (C1)" }
+  ],
+  "meta": {
+    "note": "Work authorization: EU citizen (Luxembourg) — authorized to work across the EU/EEA without sponsorship. Additional Iranian and Malaysian citizenship. Availability: immediate; fully remote with flexible overlap across EU, US, and Asian time zones.",
+    "canonical": "https://zarnikhiaryan78-cmd.github.io/psychic-train/resume.json",
+    "lastModified": "2026-07-16"
+  }
+}

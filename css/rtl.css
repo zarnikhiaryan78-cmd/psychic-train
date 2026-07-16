@@ -1,0 +1,22 @@
+/* RTL adjustments for the Farsi page. Loads after resume.css. */
+
+:root {
+  --font-heading: "Vazirmatn", system-ui, sans-serif;
+  --font-body: "Vazirmatn", system-ui, sans-serif;
+}
+
+/* Negative tracking harms Perso-Arabic script — neutralize it everywhere. */
+body, h1, h2, h3, h4, h5, h6,
+.name, .name-alt, .headline, .entry-title, .cert-title, .pub-title, .skill-cat {
+  letter-spacing: 0 !important;
+}
+
+/* Mirror the timeline rail and bullet dashes. */
+.timeline { padding-left: 0; padding-right: 30px; }
+.timeline::before { left: auto; right: 3px; }
+.timeline-item::before { left: auto; right: -30px; }
+.entry-points li { padding-left: 0; padding-right: 22px; }
+.entry-points li::before { left: auto; right: 0; }
+
+/* Latin-script data (phone, email, URLs) stays LTR inside RTL text. */
+.ltr { direction: ltr; unicode-bidi: isolate; }
