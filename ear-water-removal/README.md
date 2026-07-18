@@ -86,6 +86,11 @@ ffmpeg -stream_loop 20 -i ear-water-rave.mp4 -c copy ear-water-rave-1hour.mp4
 
 ## YouTube upload kit (rave edition)
 
+> **The master, channel-customized version of everything below lives in
+> [`UPLOAD-CHECKLIST.md`](UPLOAD-CHECKLIST.md)** — final title, description,
+> tags, captions, Studio settings, and the Marketing_Gs growth plan.
+> Use that when publishing; this section is kept as background.
+
 **Title options** (pick one):
 
 1. Water Stuck in Your Ear? RAVE It Out 🌊🔊 165 Hz Ear Water Removal Techno

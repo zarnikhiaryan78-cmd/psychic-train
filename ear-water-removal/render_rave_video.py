@@ -167,16 +167,20 @@ def draw_frame(i, bass_s, bars_s, kicks_recent, total_s):
     d.polygon(drop_polygon(sx, sy), fill=(235, 245, 255))
     d.ellipse([CX - 40, CY + 10, CX + 5, CY + 80], fill=accent)
 
-    # header
-    d.text((60, 44), "EAR WATER REMOVAL RAVE", font=F42, fill=(235, 242, 255))
+    # header with channel branding
+    d.text((60, 32), "MARKETING_GS", font=F28, fill=accent)
+    d.text((60, 66), "EAR WATER REMOVAL RAVE", font=F42, fill=(235, 242, 255))
     bpm_txt = "130 BPM · A MINOR · 3:00"
     d.text((W - 60 - d.textlength(bpm_txt, font=F36), 48), bpm_txt,
            font=F36, fill=(150, 180, 220))
 
-    # section label + persistent instruction
+    # section label + persistent instruction (outro swaps in the subscribe CTA)
     lw = d.textlength(label, font=F64)
     d.text(((W - lw) / 2, 795), label, font=F64, fill=accent)
-    instr = "SPEAKER CLOSE TO EAR  ·  COMFORTABLE VOLUME  ·  BLOCKED EAR DOWN"
+    if name == "outro":
+        instr = "SUBSCRIBE · MARKETING_GS  ·  MORE SOUND TOOLS COMING"
+    else:
+        instr = "SPEAKER CLOSE TO EAR  ·  COMFORTABLE VOLUME  ·  BLOCKED EAR DOWN"
     iw = d.textlength(instr, font=F32)
     d.text(((W - iw) / 2, 885), instr, font=F32, fill=(170, 195, 230))
 
@@ -219,6 +223,7 @@ def make_thumbnail(path):
     d.text((70, 390), "RAVE IT OUT", font=font(96), fill=(0, 255, 200))
     d.rounded_rectangle([70, 540, 560, 640], 22, fill=(255, 60, 180))
     d.text((100, 558), "165 Hz · 130 BPM", font=font(56), fill=(255, 255, 255))
+    d.text((900, 660), "MARKETING_GS", font=font(34), fill=(150, 180, 255))
     img.save(path)
 
 
